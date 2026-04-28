@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - Marcelo Rubén Cerda Quipildor</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-image">
+      <svg viewBox="0 0 1600 400" xmlns="http://www.w3.org/2000/svg" class="hero-svg">
+        <defs>
+          <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+          </linearGradient>
+          <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+          </linearGradient>          <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+          </linearGradient>        </defs>
+        <!-- Fondo degradado -->
+        <rect width="1600" height="400" fill="url(#grad1)"/>
+        <!-- Elementos representativos -->
+        <!-- Ingeniería de Sistemas: engranajes -->
+        <circle cx="150" cy="150" r="40" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.8"/>
+        <circle cx="150" cy="150" r="25" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.6"/>
+        <circle cx="150" cy="150" r="10" fill="#ffffff" opacity="0.9"/>
+        <!-- Desarrollo Web: navegador con código -->
+        <rect x="400" y="120" width="80" height="60" fill="none" stroke="#ffffff" stroke-width="3" rx="5"/>
+        <rect x="410" y="130" width="60" height="8" fill="#ffffff" opacity="0.8"/>
+        <rect x="410" y="145" width="40" height="8" fill="#ffffff" opacity="0.6"/>
+        <rect x="410" y="160" width="50" height="8" fill="#ffffff" opacity="0.7"/>
+        <!-- IA: neurona -->
+        <circle cx="700" cy="150" r="30" fill="none" stroke="#ffffff" stroke-width="3"/>
+        <circle cx="685" cy="135" r="5" fill="#ffffff"/>
+        <circle cx="715" cy="135" r="5" fill="#ffffff"/>
+        <circle cx="700" cy="165" r="5" fill="#ffffff"/>
+        <line x1="685" y1="135" x2="700" y2="150" stroke="#ffffff" stroke-width="2"/>
+        <line x1="715" y1="135" x2="700" y2="150" stroke="#ffffff" stroke-width="2"/>
+        <line x1="700" y1="165" x2="700" y2="150" stroke="#ffffff" stroke-width="2"/>
+        <!-- DevOps: ciclo infinito -->
+        <path d="M 900 150 Q 950 120 1000 150 Q 950 180 900 150 Z" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.8"/>
+        <circle cx="900" cy="150" r="8" fill="#ffffff"/>
+        <circle cx="1000" cy="150" r="8" fill="#ffffff"/>
+        <!-- Ingeniería de Datos: base de datos -->
+        <rect x="1250" y="130" width="60" height="40" fill="none" stroke="#ffffff" stroke-width="3" rx="5"/>
+        <rect x="1260" y="140" width="40" height="6" fill="#ffffff" opacity="0.7"/>
+        <rect x="1260" y="150" width="30" height="6" fill="#ffffff" opacity="0.6"/>
+        <rect x="1260" y="160" width="35" height="6" fill="#ffffff" opacity="0.8"/>
+        <!-- Elementos decorativos -->
+        <circle cx="100" cy="300" r="20" fill="url(#grad2)" opacity="0.7"/>
+        <circle cx="400" cy="250" r="15" fill="url(#grad3)" opacity="0.6"/>
+        <circle cx="700" cy="320" r="18" fill="url(#grad2)" opacity="0.5"/>
+        <circle cx="1100" cy="280" r="12" fill="url(#grad3)" opacity="0.8"/>
+        <circle cx="1400" cy="300" r="16" fill="url(#grad2)" opacity="0.6"/>
+        <circle cx="1500" cy="250" r="14" fill="url(#grad3)" opacity="0.7"/>
+        <rect x="50" y="50" width="100" height="4" fill="#ffffff" opacity="0.5" rx="2"/>
+        <rect x="300" y="70" width="80" height="4" fill="#ffffff" opacity="0.4" rx="2"/>
+        <rect x="600" y="50" width="120" height="4" fill="#ffffff" opacity="0.5" rx="2"/>
+        <rect x="900" y="70" width="90" height="4" fill="#ffffff" opacity="0.4" rx="2"/>
+        <rect x="1200" y="50" width="110" height="4" fill="#ffffff" opacity="0.5" rx="2"/>
+        <rect x="1450" y="70" width="100" height="4" fill="#ffffff" opacity="0.4" rx="2"/>
+        <!-- Líneas conectivas -->
+        <line x1="150" y1="150" x2="400" y2="140" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+        <line x1="480" y1="140" x2="700" y2="150" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+        <line x1="730" y1="150" x2="900" y2="150" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+        <line x1="1010" y1="150" x2="1250" y2="150" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+      </svg>
+    </div>
+    <div class="hero-content">
+      <h1>Marcelo Rubén Cerda Quipildor</h1>
+      <p class="subtitle">Portafolio profesional desde Bolivia</p>
+      <p class="description">Presentación de servicios, proyectos y experiencia laboral con una visualización clara y moderna.</p>
+      <nav class="nav-menu" aria-label="Navegación principal">
+        <a href="#about">Sobre mí</a>
+        <a href="#experience">Experiencia</a>
+        <a href="#projects">Proyectos</a>
+        <a href="#skills">Habilidades/Skills</a>
+      </nav>
+      <div class="hero-meta">
+        <span>Desarrollo web</span>
+        <span>Consultoría TI</span>
+        <span>Gestión de proyectos</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="skills" class="card skills-top">
+      <h2>Habilidades/Skills</h2>
+      <div class="skill-grid" id="skillList"></div>
+    </section>
+
+    <section id="chartSection" class="card chart-card">
+      <div class="chart-card-grid">
+        <div class="chart-info">
+          <h2>Visualización de proyectos/servicios</h2>
+          <p>Este gráfico muestra el peso relativo de cada tipo de proyecto y servicio dentro de tu trabajo. La tarjeta del lado derecho presenta el gráfico en un recuadro compacto para una lectura rápida.</p>
+        </div>
+        <div class="chart-panel">
+          <div class="chart-panel-header">Proyectos y servicios</div>
+          <div class="chart-wrapper chart-small">
+            <canvas id="projectChart"></canvas>
+          </div>
+          <div id="chartLegend" class="chart-legend"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="card">
+      <h2>Sobre mí</h2>
+      <p id="aboutText">Resumen profesional y enfoque laboral. Reemplaza este texto con la información real de tu currículum.</p>
+    </section>
+
+    <section id="experience" class="card">
+      <h2>Experiencia laboral</h2>
+      <div id="experienceList"></div>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Proyectos y servicios</h2>
+      <div id="projectList" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Portafolio creado para mostrar tu trabajo y servicios de forma clara y visual.</p>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
